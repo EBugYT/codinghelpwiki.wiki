@@ -1,1 +1,1 @@
-by EBug(@EBugYT)
+by EBug([@EBugYT](https://github.com/EBugYT))
